@@ -1,0 +1,16 @@
+a,b,only_a_right,only_b_right,p
+Siamese CNN,FaceNet cosine,17,2852,0.0
+Siamese CNN,FaceNet + LR,18,2846,0.0
+Siamese CNN,FaceNet fine-tuned,31,2860,0.0
+Siamese CNN,ArcFace cosine,1,2864,0.0
+Siamese CNN,ArcFace + LR,1,2865,0.0
+FaceNet cosine,FaceNet + LR,17,10,0.2477886
+FaceNet cosine,FaceNet fine-tuned,24,18,0.4407991
+FaceNet cosine,ArcFace cosine,8,36,2.54486e-05
+FaceNet cosine,ArcFace + LR,7,36,8.963039e-06
+FaceNet + LR,FaceNet fine-tuned,25,26,1.0
+FaceNet + LR,ArcFace cosine,9,44,1.220851e-06
+FaceNet + LR,ArcFace + LR,8,44,4.039322e-07
+FaceNet fine-tuned,ArcFace cosine,11,45,5.378318e-06
+FaceNet fine-tuned,ArcFace + LR,10,45,2.057265e-06
+ArcFace cosine,ArcFace + LR,0,1,1.0

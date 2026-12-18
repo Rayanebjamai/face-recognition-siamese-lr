@@ -1,0 +1,3 @@
+Features chosen per fold: {0: 'cos', 1: 'cos', 2: 'cos', 3: 'cos', 4: 'cos', 5: 'cos', 6: 'cos', 7: 'cos', 8: 'cos', 9: 'cos'}
+Reading: cosine 99.78%, logistic regression 99.80% (McNemar p = 1).
+Reading: best accuracy is 99.80% (ArcFace + LR).
