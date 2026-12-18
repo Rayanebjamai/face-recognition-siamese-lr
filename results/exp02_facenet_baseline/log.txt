@@ -1,0 +1,2 @@
+Reading: choosing the central face changes accuracy from 97.02% to 99.32% (McNemar p = 5.7e-42). Gallery: 1680 people.
+Reading: 'contrast difference' is the factor most related to low similarity.
