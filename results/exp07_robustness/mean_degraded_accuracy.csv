@@ -1,0 +1,9 @@
+system,mean_accuracy_25_conditions
+ArcFace + LR-aug,0.9881
+ArcFace + LR,0.9845
+ArcFace cosine,0.984
+FaceNet fine-tuned,0.9621
+FaceNet + LR-aug,0.9529
+FaceNet cosine,0.9462
+FaceNet + LR,0.9416
+Siamese CNN,0.5115

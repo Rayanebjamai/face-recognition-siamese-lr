@@ -1,0 +1,3 @@
+5989 photos x 26 conditions
+Reading: averaged over the 25 conditions, frozen FaceNet gets 94.62% and fine-tuned FaceNet 96.21%. Best: ArcFace + LR-aug.
+Accuracy, then share of same-person pairs rejected, by pose difference

@@ -1,0 +1,6 @@
+index,similar,medium,different
+FaceNet cosine,0.992,0.9945,0.993
+FaceNet + LR,0.9915,0.995,0.9895
+ArcFace cosine,0.998,0.997,0.9985
+ArcFace + LR,0.998,0.997,0.999
+FaceNet fine-tuned,0.99,0.992,0.9945
