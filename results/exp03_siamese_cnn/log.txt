@@ -1,0 +1,21 @@
+GPUs: 2  training steps per fold: {'repo': 3000, 'small': 4000}  pairs per step: 128
+repo network, fold 0: test accuracy 0.732
+repo network, fold 1: test accuracy 0.747
+repo network, fold 2: test accuracy 0.748
+repo network, fold 3: test accuracy 0.782
+repo network, fold 4: test accuracy 0.738
+repo network, fold 5: test accuracy 0.768
+repo network, fold 6: test accuracy 0.788
+repo network, fold 7: test accuracy 0.768
+repo network, fold 8: test accuracy 0.735
+repo network, fold 9: test accuracy 0.738
+small network, fold 0: test accuracy 0.512
+small network, fold 1: test accuracy 0.547
+small network, fold 2: test accuracy 0.525
+small network, fold 3: test accuracy 0.507
+small network, fold 4: test accuracy 0.518
+small network, fold 5: test accuracy 0.517
+small network, fold 6: test accuracy 0.523
+small network, fold 7: test accuracy 0.508
+small network, fold 9: test accuracy 0.518
+Reading: from scratch the networks reach 75.5% (repo) and 52.1% (small).
