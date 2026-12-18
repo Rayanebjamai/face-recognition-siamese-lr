@@ -1,0 +1,4 @@
+index,photos
+photos with no face found,1
+photos with several faces,1896
+photos where the two rules pick different faces,303

@@ -1,0 +1,1 @@
+Reading: 71% of people have a single photo, so a classifier with one class per person cannot be trained on most of them. This is why a Siamese (pair) model is used.
