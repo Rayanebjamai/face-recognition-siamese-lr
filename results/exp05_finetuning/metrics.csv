@@ -1,0 +1,5 @@
+system,acc,acc_se,auc,eer,tar_far_1e2,tar_far_1e3,errors,mcnemar_p_vs_frozen
+"Frozen FaceNet, cosine",0.9932,0.001,0.9993,0.0067,0.9947,0.9637,41,1.0
+Frozen FaceNet + LR (exp04),0.992,0.0012,0.9994,0.0087,0.9933,0.976,48,0.2478
+"Fine-tuned, clean photos only",0.9927,0.0013,0.9996,0.0062,0.995,0.957,44,0.7359
+"Fine-tuned, with classroom photos",0.9922,0.0017,0.9996,0.0062,0.995,0.969,47,0.4408

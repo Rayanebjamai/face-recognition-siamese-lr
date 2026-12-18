@@ -1,0 +1,3 @@
+trainable options: {'embedding layer': '0.9M parameters', '+ last 6 blocks': '10.5M parameters', '+ reduction block': '13.9M parameters'}
+Reading: frozen 99.32%, fine-tuned 99.22% on clean photos. exp07 tests the same model on degraded photos.
+saved 13 fine-tuned models. Configuration: + last 6 blocks 1e-05
