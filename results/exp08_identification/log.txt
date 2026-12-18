@@ -1,0 +1,2 @@
+158 people in the class pool
+Reading: with 5 clean enrolment photos the best method is ArcFace cosine to mean, naming 99.8% of students correctly.

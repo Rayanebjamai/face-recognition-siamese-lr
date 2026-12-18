@@ -1,0 +1,6 @@
+condition,FaceNet fine-tuned,FaceNet cosine,FaceNet pair LR,ArcFace cosine,ArcFace pair LR
+clean,0.947,0.955,0.94,0.996,0.996
+blur_5,0.189,0.162,0.152,0.937,0.937
+lowres_0.125,0.309,0.289,0.26,0.938,0.938
+dark_4,0.786,0.804,0.779,0.993,0.993
+occlusion_0.4,0.23,0.225,0.204,0.812,0.812
