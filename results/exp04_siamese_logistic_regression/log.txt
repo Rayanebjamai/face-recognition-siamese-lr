@@ -1,0 +1,3 @@
+Features chosen per fold: {0: 'all', 1: 'all', 2: 'product', 3: 'all', 4: 'product', 5: 'product', 6: 'product', 7: 'product', 8: 'product', 9: 'product'}
+Reading: cosine 99.32%, logistic regression 99.20% (McNemar p = 0.25).
+48 errors out of 6000
